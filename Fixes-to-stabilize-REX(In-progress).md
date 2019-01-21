@@ -19,3 +19,5 @@ This contains the fixes that are tried in the effort to stabilize the REX. Part 
 > 	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
 
 > 	... 12 more
+
+- Fixed the above issue by adding `nekohtml` dependency. Still, after running the `RexController` the output file `output.quad` is empty.
