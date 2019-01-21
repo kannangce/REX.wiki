@@ -21,3 +21,5 @@ This contains the fixes that are tried in the effort to stabilize the REX. Part 
 > 	... 12 more
 
 - Fixed the above issue by adding `nekohtml` dependency. Still, after running the `RexController` the output file `output.quad` is empty.
+
+- As investigated further, the _Xpath Learnings_ given by `ALFREDXPathLearner` doesn't matches the Xpath of the any of the documents that have been stored.
