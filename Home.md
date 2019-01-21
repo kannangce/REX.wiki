@@ -1,1 +1,2 @@
-Welcome to the REX wiki!
+This wiki is meant to get started with using Rex. The tool is not under maintenance by the creators. And we are still working on stabilizing it.
+To get started with refer [here](https://github.com/kannangce/REX/wiki/Experiment-Path).
