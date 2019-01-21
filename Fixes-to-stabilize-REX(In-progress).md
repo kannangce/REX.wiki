@@ -5,3 +5,17 @@ This contains the fixes that are tried in the effort to stabilize the REX. Part 
 - When running "RexController", it seemed like the lucene index(`org.aksw.rex.crawler.CrawlIndex.searchHTML(String)`) is not containing any data. Yet to analyze the unzipped file(`imdb-title-index.7z`).
 
 - Tried running `org.aksw.rex.crawler.URLCrawlerController` to build the index of imdb. Got the error `Scheme 'https' not registered.` Fixed that by adding `config.setIncludeHttpsPages(true);`  in `URLCrawlerController`.
+
+- To have the positive examples available in the lucene index, hardcoded the movies and director to the crawler and added those to index. Updated the imdb urls to `https` and tried running `RexController`, getting the issue,
+
+> Caused by: java.lang.ClassNotFoundException: org.cyberneko.html.parsers.DOMParser
+
+> 	at java.net.URLClassLoader.findClass(URLClassLoader.java:381)
+
+> 	at java.lang.ClassLoader.loadClass(ClassLoader.java:424)
+
+> 	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:349)
+
+> 	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
+
+> 	... 12 more
